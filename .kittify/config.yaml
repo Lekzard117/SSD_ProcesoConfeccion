@@ -1,0 +1,12 @@
+project:
+  uuid: 104708b2-57ee-4cb7-a40b-38771196d577
+  slug: ssdv1
+  node_id: e78b06fd9282
+  build_id: b448c90f-7492-4355-9523-9c87981bccee
+vcs:
+  type: git
+agents:
+  available:
+  - opencode
+  auto_commit: true
+  lint_on_edit: false

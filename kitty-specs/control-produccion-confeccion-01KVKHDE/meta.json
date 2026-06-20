@@ -6,6 +6,7 @@
   "mission_number": null,
   "mission_slug": "control-produccion-confeccion-01KVKHDE",
   "mission_type": "software-dev",
+  "pr_bound": true,
   "purpose_context": "El sistema permitirá a talleres de confección digitalizar el control de producción: registrar órdenes, llevar seguimiento de corte y costura de componentes por talla, calcular saldos automáticamente, y gestionar acceso basado en roles (Administrador, Diseño, Confección). MVP enfocado en los módulos de Autenticación, Prendas/Órdenes de Producción, y Componentes.",
   "purpose_tldr": "MVP del sistema de control de producción para confección de prendas de vestir con gestión de órdenes, componentes y autenticación por roles",
   "slug": "control-produccion-confeccion-01KVKHDE",
