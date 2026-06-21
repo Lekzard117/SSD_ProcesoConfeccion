@@ -5,12 +5,13 @@
   "mission_slug": "control-produccion-confeccion-01KVKHDE",
   "mission_type": "software-dev",
   "per_lane_counts": {
-    "planned": 4
+    "blocked": 1,
+    "planned": 3
   },
   "per_wp": [
     {
       "fractional_progress": 0.0,
-      "lane": "planned",
+      "lane": "blocked",
       "lane_weight": 0.0,
       "wp_id": "WP01",
       "wp_weight": 1.0

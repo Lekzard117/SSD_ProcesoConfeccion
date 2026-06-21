@@ -22,6 +22,7 @@ subtasks:
 - T022
 - T023
 agent: claude
+shell_pid: '76438'
 history: []
 agent_profile: implementer-ivan
 authoritative_surface: src/backend/api/production

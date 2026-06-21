@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "mission_slug": "control-produccion-confeccion-01KVKHDE",
+  "mission_id": "01KVKHDEBKPXNZVCDF4VWP176K",
+  "mission_branch": "kitty/mission-control-produccion-confeccion-01KVKHDE",
+  "target_branch": "feat/control-produccion-confeccion",
+  "lanes": [
+    {
+      "lane_id": "lane-a",
+      "wp_ids": [
+        "WP01"
+      ],
+      "write_scope": [
+        "src/backend/api/auth.py",
+        "src/frontend/src/contexts/AuthContext.tsx",
+        "src/models/user.py",
+        "tests/api/test_auth.py"
+      ],
+      "predicted_surfaces": [
+        "api"
+      ],
+      "depends_on_lanes": [],
+      "parallel_group": 0
+    },
+    {
+      "lane_id": "lane-b",
+      "wp_ids": [
+        "WP02"
+      ],
+      "write_scope": [
+        "frontend/src/pages/garments/",
+        "frontend/src/pages/orders/",
+        "src/backend/api/garments.py",
+        "src/backend/api/orders.py",
+        "src/models/componente.py",
+        "src/models/garment.py",
+        "src/models/orden.py",
+        "src/models/talla.py"
+      ],
+      "predicted_surfaces": [
+        "api",
+        "dashboard"
+      ],
+      "depends_on_lanes": [
+        "lane-a"
+      ],
+      "parallel_group": 1
+    },
+    {
+      "lane_id": "lane-c",
+      "wp_ids": [
+        "WP03"
+      ],
+      "write_scope": [
+        "frontend/src/pages/production/",
+        "src/backend/api/production.py",
+        "src/models/produccion.py"
+      ],
+      "predicted_surfaces": [
+        "api",
+        "artifact-rendering"
+      ],
+      "depends_on_lanes": [
+        "lane-b"
+      ],
+      "parallel_group": 2
+    },
+    {
+      "lane_id": "lane-d",
+      "wp_ids": [
+        "WP04"
+      ],
+      "write_scope": [
+        "frontend/package.json",
+        "frontend/vite.config.ts",
+        "src/backend/app.py",
+        "src/backend/config.py",
+        "src/backend/migrations/",
+        "src/backend/requirements.txt"
+      ],
+      "predicted_surfaces": [
+        "api"
+      ],
+      "depends_on_lanes": [
+        "lane-a",
+        "lane-b",
+        "lane-c"
+      ],
+      "parallel_group": 3
+    }
+  ],
+  "computed_at": "2026-06-21T04:59:29.948697+00:00",
+  "computed_from": "dependency_graph+ownership",
+  "planning_artifact_wps": []
+}
