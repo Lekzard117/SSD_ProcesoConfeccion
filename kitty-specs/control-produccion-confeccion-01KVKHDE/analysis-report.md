@@ -1,3 +1,34 @@
+---
+schema_version: 1
+artifact_type: spec-kitty.analysis-report
+command: /spec-kitty.analyze
+mission_slug: control-produccion-confeccion-01KVKHDE
+mission_id: 01KVKHDEBKPXNZVCDF4VWP176K
+generated_at: '2026-06-21T05:02:10.096723+00:00'
+analyzer_agent: opencode
+input_artifacts:
+  spec.md:
+    path: /home/lekzard117/Documentos/models/SSDv1/kitty-specs/control-produccion-confeccion-01KVKHDE/spec.md
+    sha256: b82878d8a7e52409ace6942f67a8248928dd9abbff05d40443815db974fc548d
+  plan.md:
+    path: /home/lekzard117/Documentos/models/SSDv1/kitty-specs/control-produccion-confeccion-01KVKHDE/plan.md
+    sha256: c31e2c6e14d9731e2ef9bce98edab21d130f4d56dc6f3b09939564a92e6b2d45
+  tasks.md:
+    path: /home/lekzard117/Documentos/models/SSDv1/kitty-specs/control-produccion-confeccion-01KVKHDE/tasks.md
+    sha256: cd1baae0327d5b2d97284abe1a2937332b87a54d941cd5eebe8b134bd64de1fb
+  charter:
+    path: /home/lekzard117/Documentos/models/SSDv1/.kittify/charter/charter.md
+    sha256: e48956bedd404b86f5eb90a606c60838e71510d389b108afdabb4ba17f97aae6
+verdict: unknown
+issue_counts:
+  low:
+  info:
+  medium:
+  critical:
+  high:
+findings: []
+---
+
 # Analysis Report: Sistema de Control de Producción
 
 **Mission**: `control-produccion-confeccion-01KVKHDE`
