@@ -1,0 +1,26 @@
+{
+  "lanes": {
+    "planned": [
+      "WP01",
+      "WP02",
+      "WP03",
+      "WP04"
+    ]
+  },
+  "materialized_at": "2026-06-21T04:14:27.157637+00:00",
+  "mission_number": null,
+  "mission_slug": "control-produccion-confeccion-01KVKHDE",
+  "mission_type": "software-dev",
+  "summary": {
+    "approved": 0,
+    "blocked": 0,
+    "canceled": 0,
+    "claimed": 0,
+    "done": 0,
+    "for_review": 0,
+    "in_progress": 0,
+    "in_review": 0,
+    "planned": 4
+  },
+  "total_wps": 4
+}

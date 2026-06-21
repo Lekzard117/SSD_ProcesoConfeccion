@@ -46,7 +46,7 @@ Sistema web que permite a talleres de confección digitalizar el control del pro
 **Acceptance Criteria:**
 - Puedo crear una orden con fecha y estado inicial "Activa"
 - Puedo agregar una o más prendas a la orden
-- Para cada prenda, puedo definir cantidades objetivo por talla (S, M, L, XL, etc.)
+- Para cada prenda, puedo definir cantidades objetivo por talla de tipo: (S, M, L, XL, etc.) o tallas de valor numeico (2,4,6,8,10,12,14,16,18,20)
 - El sistema asigna un ID único a la orden automáticamente
 - La orden creada aparece en el listado de órdenes activas
 
@@ -65,7 +65,7 @@ Sistema web que permite a talleres de confección digitalizar el control del pro
 **Acceptance Criteria:**
 - Puedo asociar uno o más componentes a un tipo de prenda
 - Cada componente tiene nombre y tipo (Tela, Forro)
-- Puedo registrar información técnica (largo, ancho) por componente y talla
+- Puedo registrar información técnica (largo, ancho, tipo) por componente y talla
 - La lista de componentes de una prenda es visible desde el detalle de la prenda
 
 ### US-06: Registrar corte de componentes
@@ -141,7 +141,7 @@ Sistema web que permite a talleres de confección digitalizar el control del pro
 |---|---|---|---|
 | NFR-001 | El sistema debe funcionar en navegadores web estándar sin instalación de software adicional | Compatible con Chrome, Firefox, Edge | Approved |
 | NFR-002 | El sistema debe ejecutarse en dispositivos de bajo costo | Funcional en hardware básico de taller | Approved |
-| NFR-003 | El sistema debe estar disponible durante la jornada laboral (6-8 horas) | 99% disponibilidad en horario laboral | Approved |
+| NFR-003 | El sistema debe estar disponible durante la jornada laboral (6-10 horas) | 99% disponibilidad en horario laboral | Approved |
 | NFR-004 | El sistema debe recuperar el último estado sin pérdida de datos ante fallos de red o energía | Recuperación automática al reiniciar | Approved |
 | NFR-005 | La interfaz debe permitir registrar operaciones con pocos clics | Máximo 3 clics para registrar corte o costura | Approved |
 | NFR-006 | La interfaz del sistema debe estar en español | Toda la UI en español | Approved |
@@ -163,7 +163,7 @@ Sistema web que permite a talleres de confección digitalizar el control del pro
 | Orden de Producción | Solicitud de fabricación de un conjunto de prendas con cantidades objetivo | Pedido, Lote, Orden de trabajo |
 | TipoPrenda | Modelo de prenda de vestir (Camisa, Pantalón, etc.) | Prenda, Artículo |
 | Componente | Parte o pieza que compone una prenda (Manga, Delantero, Espalda) | Pieza, Parte, Insumo |
-| Talla | Variante de tamaño de una prenda (S, M, L, XL) | Medida, Tamaño |
+| Talla | Variante de tamaño de una prenda (S, M, L, XL) (2,4,6,8,10,12,14,16,18,20)| Medida, Tamaño |
 | Saldo | Cálculo derivado: Pendiente = Objetivo - Producido | Restante, Faltante |
 | RegistroProducción | Evento de corte o costura con fecha y cantidad | Movimiento, Transacción |
 
@@ -173,7 +173,7 @@ Sistema web que permite a talleres de confección digitalizar el control del pro
 - **OrdenProduccion**: ID, fechaCreación, estado (Activa, Completada, Cancelada)
 - **DetalleOrden**: ID, ordenProducción, tipoPrenda, talla, cantidadObjetivo, cantidadProducida
 - **TipoPrenda**: ID, nombre, descripción, informaciónTécnica (largo, ancho)
-- **Talla**: ID, nombre (S, M, L, XL), orden
+- **Talla**: ID, nombre (S, M, L, XL) o (2,4,6,8,10,12,14,16,18,20), orden
 - **Componente**: ID, nombre, tipo (Tela, Forro), informaciónTécnica, tipoPrenda
 - **RegistroProduccion**: ID, fecha, cantidad, tipoRegistro (Corte, Costura), detalleOrden, componente
 

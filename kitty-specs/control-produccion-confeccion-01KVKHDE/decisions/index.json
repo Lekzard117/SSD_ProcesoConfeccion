@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "created_at": "2026-06-20T23:52:40.144242Z",
+      "decision_id": "01KVKQ6SEGNW5THJ3D525ACHEM",
+      "final_answer": "JWT (JSON Web Tokens) - Simple para SPA, stateless",
+      "input_key": "auth_strategy",
+      "mission_id": "01KVKHDEBKPXNZVCDF4VWP176K",
+      "mission_slug": "control-produccion-confeccion-01KVKHDE",
+      "opened_by": "cli",
+      "options": [
+        "JWT (JSON Web Tokens) - Simple para SPA, stateless",
+        "Sesiones (Flask-Login + cookies) - Tradicional, stateful"
+      ],
+      "origin_flow": "plan",
+      "other_answer": false,
+      "question": "\u00bfEstrategia de autenticaci\u00f3n para la SPA React + Flask API?",
+      "rationale": null,
+      "resolved_at": "2026-06-21T00:26:33.152132Z",
+      "resolved_by": null,
+      "slot_key": "plan.architecture.auth-strategy",
+      "status": "resolved",
+      "step_id": null,
+      "summary_json": null
+    }
+  ],
+  "mission_id": "01KVKHDEBKPXNZVCDF4VWP176K",
+  "version": 1
+}
