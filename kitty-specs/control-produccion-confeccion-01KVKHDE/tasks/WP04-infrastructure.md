@@ -17,8 +17,7 @@ subtasks:
 - T018
 - T024
 - T025
-agent: claude
-shell_pid: '76438'
+agent: "opencode"
 history: []
 agent_profile: implementer-ivan
 authoritative_surface: src/backend/
@@ -40,6 +39,7 @@ owned_files:
 - frontend/vite.config.ts
 role: implementer
 tags: []
+shell_pid: "76438"
 ---
 
 ## ⚡ Do This First: Load Agent Profile
@@ -74,3 +74,10 @@ Dockerfile, docker-compose.yml with Postgres, Flask, nginx.
 - [ ] Vite dev server starts and proxies API
 - [ ] Logging configured
 - [ ] Docker Compose runs full stack (optional)
+
+## Activity Log
+
+- 2026-06-21T06:07:14Z – opencode – shell_pid=76438 – Assigned agent via action command
+- 2026-06-21T06:08:48Z – opencode – shell_pid=76438 – Ready for review: migrations, Vite scaffold, logging, Docker. 27 tests pass.
+- 2026-06-21T06:08:57Z – opencode – shell_pid=76438 – Started review via action command
+- 2026-06-21T06:09:27Z – user – shell_pid=76438 – Review passed: migrations scaffold, Vite proxy, JSON logging, Docker Compose. 27 tests pass.

@@ -1,49 +1,49 @@
 {
-  "event_count": 5,
-  "last_event_id": "01KVM8Y6Y6QQ58XA9RMVZZFQ9H",
-  "materialized_at": "2026-06-21T05:02:33.414299+00:00",
-  "mission_number": "",
+  "event_count": 30,
+  "last_event_id": "01KVMCVGGAC9CHKZ2KW75KRDV6",
+  "materialized_at": "2026-06-21T06:10:59.210187+00:00",
+  "mission_number": "1",
   "mission_slug": "control-produccion-confeccion-01KVKHDE",
   "mission_type": "software-dev",
   "summary": {
     "approved": 0,
-    "blocked": 1,
+    "blocked": 0,
     "canceled": 0,
     "claimed": 0,
-    "done": 0,
+    "done": 4,
     "for_review": 0,
     "in_progress": 0,
     "in_review": 0,
-    "planned": 3
+    "planned": 0
   },
   "work_packages": {
     "WP01": {
-      "actor": "opencode",
-      "force_count": 0,
-      "lane": "blocked",
-      "last_event_id": "01KVM8Y6Y6QQ58XA9RMVZZFQ9H",
-      "last_transition_at": "2026-06-21T05:02:33.414299+00:00"
+      "actor": "merge",
+      "force_count": 1,
+      "lane": "done",
+      "last_event_id": "01KVMCV4Y0T5KWNXJ4946NMAVR",
+      "last_transition_at": "2026-06-21T06:10:47.360618+00:00"
     },
     "WP02": {
-      "actor": "finalize-tasks",
+      "actor": "merge",
       "force_count": 0,
-      "lane": "planned",
-      "last_event_id": "01KVM65XDTD86BN8PK2V1MT4M3",
-      "last_transition_at": "2026-06-21T04:14:20.090323+00:00"
+      "lane": "done",
+      "last_event_id": "01KVMCV90ACPMYKWZ9V58RXHFR",
+      "last_transition_at": "2026-06-21T06:10:51.530199+00:00"
     },
     "WP03": {
-      "actor": "finalize-tasks",
+      "actor": "merge",
       "force_count": 0,
-      "lane": "planned",
-      "last_event_id": "01KVM660QX21V4WPPM4D3Z8NVF",
-      "last_transition_at": "2026-06-21T04:14:23.485991+00:00"
+      "lane": "done",
+      "last_event_id": "01KVMCVCPQGM5ZNE50FCB3V5D2",
+      "last_transition_at": "2026-06-21T06:10:55.319176+00:00"
     },
     "WP04": {
-      "actor": "finalize-tasks",
+      "actor": "merge",
       "force_count": 0,
-      "lane": "planned",
-      "last_event_id": "01KVM664ANR6TAE4TDS552J6TP",
-      "last_transition_at": "2026-06-21T04:14:27.157637+00:00"
+      "lane": "done",
+      "last_event_id": "01KVMCVGGAC9CHKZ2KW75KRDV6",
+      "last_transition_at": "2026-06-21T06:10:59.210187+00:00"
     }
   }
 }

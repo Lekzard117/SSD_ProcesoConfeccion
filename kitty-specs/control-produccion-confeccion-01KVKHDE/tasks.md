@@ -17,18 +17,18 @@
 | T011 | Implement Corte Event Handling | WP03 | [P] |
 | T012 | Implement Costura Event Handling | WP03 | [P] |
 | T013 | Add Balance Calculation Logic | WP03 | [P] |
-| T014 | Build PostgreSQL Migration Scripts | WP04 | [P] |
-| T015 | Set up Flask Application Factory | WP04 | [P] |
+| T014 | Build PostgreSQL Migration Scripts | WP04 | [D] |
+| T015 | Set up Flask Application Factory | WP04 | [D] |
 | T016 | Configure Flask-JWT-Extended for JWT Auth | WP01 | [P] |
 | T017 | Design REST API Contracts | WP01 | [P] |
-| T018 | Build Vite Frontend Scaffold | WP04 | [P] |
+| T018 | Build Vite Frontend Scaffold | WP04 | [D] |
 | T019 | Implement Auth Context in React | WP01 | [P] |
 | T020 | Implement Rate Limit UI Feedback | WP01 | [P] |
 | T021 | Create Dashboard for Order Progress | WP02 | [P] |
 | T022 | Add Statistics Visualization | WP03 | [P] |
 | T023 | Optimize Query Performance | WP03 | [P] |
-| T024 | Add Simple Logging | WP04 | [P] |
-| T025 | Dockerize Application (Optional) | WP04 | [P] |
+| T024 | Add Simple Logging | WP04 | [D] |
+| T025 | Dockerize Application (Optional) | WP04 | [D] |
 
 ## Work Packages
 

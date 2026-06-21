@@ -28,4 +28,5 @@
 .kittify/runtime/
 .kittify/sync-state.json
 .kittify/workspaces/
-.worktrees/
+.venv/
+__pycache__/
